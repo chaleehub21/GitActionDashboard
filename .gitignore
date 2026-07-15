@@ -1,0 +1,18 @@
+## Secrets - never commit
+.env
+*.pem
+config.txt
+
+## .NET
+bin/
+obj/
+*.user
+
+## Node / frontend
+node_modules/
+dist/
+.vite/
+
+## OS / editor
+.DS_Store
+*.log
